@@ -60,6 +60,6 @@ company SOP and SHE policy. Including Manage GR or issuance activities at SPBKB.
    - Sertification Administrative – PT. sintekindo (2016) dengan nilai 86,5/100
 
 ## Connect with me:
-[![website](./img/linkedin-light.svg)](https://www.linkedin.com/in/lukmanul-hakim-9103a9146#gh-light-mode-only)
+[<img width="76" height="78" alt="image" src="https://github.com/user-attachments/assets/ac0ec6ce-dbcb-4c3f-9524-0ad71b6e43d3" />](./img/linkedin-light.svg)](https://www.linkedin.com/in/lukmanul-hakim-9103a9146#gh-light-mode-only)
 [![website](./img/linkedin-dark.svg)](https://www.linkedin.com/in/lukmanul-hakim-9103a9146#gh-dark-mode-only)
 
