@@ -13,7 +13,7 @@
 - Journal Internaional (scopus) : “For The Better Future ; The Green Movement And Indonesia Manufacturng Sector Performance”
 
 ## Work Experience:
-#### 1. [PT Prima Armada Raya (PERTAMINA GROUP)](https://www.par.co.id) | Supervisor Treasury & Funding | Jakarta `28 August'2024 - Now`
+#### [PT Prima Armada Raya (PERTAMINA GROUP)](https://www.par.co.id) | Supervisor Treasury & Funding | Jakarta `28 August'2024 - Now`
    - Ensure the availability of funds, maintain liquidity, and manage cash flow and the company's financial risks.
    - Monitor and manage daily cash flow (cash receipts and disbursements).
    - Create short-term and long-term cash flow projections.
@@ -21,7 +21,7 @@
    - Manage idle funds (excess cash) in short-term investment instruments such as deposits, SBI, or money market mutual funds.
    - Seek, organize, and optimize the company's funding sources to ensure the sustainability of operations and projects.
    - Identify and seek new funding sources (bank loans, bonds, investors, leasing, etc.).
-#### 2. [PT Circleka Indonesia Utama (PRONAS GROUP)](https://www.circlekindo.com) | Supervisor Finance General and Auditing | Jakarta `04 Nov 2023-23 Aug 2024`
+#### [PT Circleka Indonesia Utama (PRONAS GROUP)](https://www.circlekindo.com) | Supervisor Finance General and Auditing | Jakarta `04 Nov 2023-23 Aug 2024`
    - Maintain account codes & chart of accounts and maintain Master Maintenance data.
    - Review CIT Reports daily and follow up on any discrepancies.
    - Participate in regional and HO audit processes, and complete fraud disclosures in the Jakarta Region
@@ -32,14 +32,14 @@
    - Document theft and security breaches and report them to management.
    - Monitor operational activities to ensure they do not violate SOPs.
    - Report monthly stock takes and report the results to management.
-#### 3. [PT Jeeves Indonesia (JEEVES GROUP)](https://www.jeeves-indonesia.com) | Finance Accounting and Tax Staff | Jakarta `08 Sep 2022-23 01 Nov 2023`
+#### [PT Jeeves Indonesia (JEEVES GROUP)](https://www.jeeves-indonesia.com) | Finance Accounting and Tax Staff | Jakarta `08 Sep 2022-23 01 Nov 2023`
    - support in preparing financial reports, especially Balance Sheet and Profit and Loss every month and meeting deadlines 100%.
    - Input the cash receipt process, record the company's income and receivables with the final output of Trial Balance, I succeeded in completing the task 100% without missing the deadline and I succeeded in reducing 90% of receivables from the previous 3 years.
    - Calculate, pay and report personal VAT every month and successfully meet company deadlines 100% without any problems with late
    - payments and VAT reporting. Apart from that, I support the creation of company PPH23 tax invoices.
    - ensure all company tax expenditures have been calculated and documented properly for subsequent reporting
    - conduct shop audits every 3 months and carry out stock taking every month
-#### 4. [PT AKR Corporindo Tbk (AKR GROUP)](https://www.Akr.co.id) | Shift Leader and Finance Opration | Jakarta `01 Aug 2019- 31 Aug 2022`
+#### [PT AKR Corporindo Tbk (AKR GROUP)](https://www.Akr.co.id) | Shift Leader and Finance Opration | Jakarta `01 Aug 2019- 31 Aug 2022`
    - Shift leader SPBKB is responsiblein coordinating activities are effective, efficient, safe, and incompliance with 
 company SOP and SHE policy. Including Manage GR or issuance activities at SPBKB.
    - Control maintenance activities
