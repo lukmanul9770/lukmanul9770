@@ -3,7 +3,7 @@
 - 🔭 I’m currently working as Supervisor Treasury and Funding Management
 - 🌱 I’m currently learning Treasury Management and Budgeting
 - 👯 I’m looking to collaborate as Treasury, Financial Accounting and Tax, Planning & Budgeting
-- 💬 Ask me about anything
+- 💬 Ask me about anything - 0859106558467
 - 📫 How to reach me: Lukman9770@gmail.com
 
 ## Education:
